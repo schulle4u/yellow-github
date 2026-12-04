@@ -8,7 +8,7 @@ async function fetchCommits(githubElement) {
     }
 
     // Fetch configuration
-    const owner = githubElement.dataset.githubOwner || 'datenstrom';
+    const owner = githubElement.dataset.githubOwner || 'annaesvensson';
     const repo = githubElement.dataset.githubRepo || 'yellow';
     const numberOfCommits = parseInt(githubElement.dataset.numberOfCommits || '5', 10);
 

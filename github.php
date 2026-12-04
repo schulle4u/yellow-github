@@ -2,7 +2,7 @@
 // Github extension, https://github.com/schulle4u/yellow-github
 
 class YellowGithub {
-    const VERSION = "0.9.0";
+    const VERSION = "1.0.0";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -16,7 +16,7 @@ class YellowGithub {
         $output = null;
         if ($name=="github" && ($type=="block" || $type=="inline")) {
             list($repo, $shortcutEntries) = $this->yellow->toolbox->getTextArguments($text);
-            if (is_string_empty($repo)) $repo = "datenstrom/yellow";
+            if (is_string_empty($repo)) $repo = "annaesvensson/yellow";
             if (is_string_empty($shortcutEntries)) $shortcutEntries = $this->yellow->system->get("githubShortcutEntries");
             $repoData = explode("/", $repo);
             $output = "<div class=\"github-repo-section\" data-github-owner=\"".htmlspecialchars($repoData[0])."\" data-github-repo=\"".htmlspecialchars($repoData[1])."\" data-number-of-commits=\"".htmlspecialchars($shortcutEntries)."\">\n";

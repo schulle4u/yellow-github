@@ -1,4 +1,4 @@
-# Github 0.9.0
+# Github 1.0.0
 
 Neueste GitHub-Repository-Commits anzeigen. Entwickelt von Steffen Schultz.
 
@@ -21,7 +21,7 @@ Diese Erweiterung verwendet GitHubs REST-API zur Abfrage von öffentlichen Repos
 
 ## Beispiele
 
-Grundlegende Verwendung, zeigt die neuesten Commits von datenstrom/yellow an: 
+Grundlegende Verwendung, zeigt die neuesten Commits von `annaesvensson/yellow` an: 
 
     [github]
     
@@ -34,5 +34,3 @@ Anderes Repository spezifizieren und mehr Commits anzeigen:
 Die folgende Einstellung kann in der Datei `system/extensions/yellow-system.ini` angepasst werden: 
 
 `GithubShortcutEntries` = Anzahl der Commits.  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

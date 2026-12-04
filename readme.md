@@ -1,4 +1,4 @@
-# Github 0.9.0
+# Github 1.0.0
 
 Display latest GitHub repository commits. Developed by Steffen Schultz.
 
@@ -21,7 +21,7 @@ This extension uses the GitHub REST API to fetch public repository information. 
 
 ## Examples
 
-Basic usage, displays what's happening at Datenstrom: 
+Basic usage, displays what's happening in Yellow development: 
 
     [github]
     
@@ -34,5 +34,3 @@ Specify repository and return more entries:
 The following settings can be configured in file `system/extensions/yellow-system.ini`: 
 
 `GithubShortcutEntries` = Number of commits.  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
