@@ -1,6 +1,6 @@
 # Github 1.0.0
 
-Display latest GitHub repository commits. Developed by Steffen Schultz.
+Display latest GitHub repository commits. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot"></p>
 

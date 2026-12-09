@@ -1,6 +1,6 @@
 # Github 1.0.0
 
-Neueste GitHub-Repository-Commits anzeigen. Entwickelt von Steffen Schultz.
+Neueste GitHub-Repository-Commits anzeigen. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 
